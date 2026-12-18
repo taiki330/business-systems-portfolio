@@ -14,7 +14,6 @@ export type SubmitIdentityVerificationState = { error?: string; success?: boolea
  * 本番のeKYCベンダー（TRUSTDOCK等）導入までの暫定実装。
  * ワーカーが身分証画像を提出し、運営の審査担当が /admin/identity-verifications で目視審査する（provider='manual'）。
  * 画像は本人のフォルダ（{worker_id}/…）にだけ保存でき、閲覧できるのは2段階認証済みの審査担当だけ（migration 022）。
- * docs/legal/04_questions-lawyer.md「5. 個人情報」参照。
  */
 export async function submitIdentityVerification(
   _prev: SubmitIdentityVerificationState,

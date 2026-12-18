@@ -17,7 +17,7 @@ Shiflun は Next.js の Server Components / Server Actions に強く依存して
 
 ### 1. 事業まわり（すでに進行中のものを含む）
 - [ ] 法人設立（[前回までのやり取り参照](../利用規約（ワーカー・店舗共通）V4ドラフト.md)）
-- [ ] **プライバシーポリシーの作成・公開**：App Store・Google Playとも、審査申請時に**公開URLでアクセスできるプライバシーポリシー**が必須です。現状これは未整備です（[docs/legal/04_questions-lawyer.md](legal/04_questions-lawyer.md)「5. 個人情報」参照）。ストア申請の**ハードブロッカー**なので、法人設立と並行して早めに着手することを推奨します
+- [ ] **プライバシーポリシーの作成・公開**：App Store・Google Playとも、審査申請時に**公開URLでアクセスできるプライバシーポリシー**が必須です。現状これは未整備です。ストア申請の**ハードブロッカー**なので、法人設立と並行して早めに着手することを推奨します
 - [ ] 本番ドメインの決定（`capacitor.config.ts` の `CAPACITOR_SERVER_URL` に設定する本番URL）
 - [ ] `capacitor.config.ts` の `appId`（`com.shiflun.app` は仮置き）を正式なものに確定。**iOS側は公開後の変更が事実上できない**ので、ストア提出前に必ず確定させること
 

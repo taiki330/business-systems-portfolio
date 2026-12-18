@@ -22,7 +22,7 @@ function parseSkillTags(formData: FormData): string[] {
 /**
  * Phase 8-B: 店舗所属は店長の事前承認を経ず、本人の自己申告で即時に反映される
  * （弁護士・自治体から、承認制が有料職業紹介の「あっせん」に該当しうると
- * 指摘されたための対応。docs/legal/05_open-issues.md 参照）。
+ * 指摘されたための対応）。
  * 店長は /managers/staff の一覧を見て、見覚えのない人物を通報できる（lib/actions/worker-flags.ts）。
  */
 export async function submitJoinRequest(

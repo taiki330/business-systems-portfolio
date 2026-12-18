@@ -11,7 +11,7 @@
 -- （悪用されても画像が汚染されるだけで、機微情報の漏洩ではないため許容）。
 --
 -- 根本対応（誰がアップロード本人か・誰が審査担当者かを認証で区別する）は
--- 別途 Auth + RLS 導入時に行う（docs/legal/05_open-issues.md 参照）。
+-- 別途 Auth + RLS 導入時に行う（migration 022 で対応済み）。
 
 DROP POLICY IF EXISTS "identity_documents_demo_select" ON storage.objects;
 

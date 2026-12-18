@@ -5,7 +5,7 @@ import { createServerClient } from "@/lib/supabase/server";
 import { Payout } from "@/lib/types/database";
 
 /**
- * docs/legal/02_money-flow.md 案A（無仲介）の暫定実装。
+ * 無仲介方式の暫定実装。
  * Shiflunは資金に触れず、店舗が直接ワーカーへ支払ったことを店舗側が申告する。
  * 支払いレコード自体は migration 015 のトリガーで出勤確定時に自動作成される。
  */

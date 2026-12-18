@@ -36,7 +36,7 @@ DROP POLICY IF EXISTS "identity_documents_demo_select" ON storage.objects;
 -- ===== supabase/migrations/015_payouts.sql =====
 -- Shiflun Phase 9-A: 支払い状況の手動記録（お金の流れの「案A：無仲介」を暫定実装）
 --
--- 背景: docs/legal/02_money-flow.md の案A（Shiflunは資金に触れず、店舗が直接ワーカーへ
+-- 背景: 無仲介方式（Shiflunは資金に触れず、店舗が直接ワーカーへ
 -- 支払う）に沿って、Shiflunは実際の送金は行わず「いくら払うべきか」の記録と
 -- 「店舗が支払い済みと申告する」機能だけを提供する。決済代行（PAY.JP Platform等）を
 -- 挟む案Bへ切り替える場合は、provider/provider_reference_id を使って拡張する想定。
@@ -105,8 +105,7 @@ CREATE TRIGGER create_payout_on_attendance
 -- provider カラムは 'manual'（今回実装）から将来 'trustdock' 等の外部ベンダーへ
 -- 差し替えることを想定した拡張ポイント。
 --
--- 個人情報の取扱いはdocs/legal/04_questions-lawyer.md「5. 個人情報」の
--- 弁護士確認待ち事項であるため、本番投入前に要確認。
+-- 個人情報の取扱いは本番投入前に要確認。
 
 CREATE TABLE public.identity_verifications (
   id UUID PRIMARY KEY DEFAULT gen_random_uuid(),
@@ -142,7 +141,6 @@ ON CONFLICT (id) DO NOTHING;
 -- 機微情報の入れ物として本番運用に耐えない設定であり、
 -- 「URL（バケット名・ファイルパス）を知っていれば誰でも読み書きできる」状態になる。
 -- 本番導入前に、認証済みユーザー・本人・審査担当者のみに制限すること
--- （docs/legal/04_questions-lawyer.md「5. 個人情報」の弁護士確認と合わせて要対応）。
 -- ============================================================
 CREATE POLICY "identity_documents_demo_insert" ON storage.objects
   FOR INSERT TO anon
@@ -169,7 +167,7 @@ CREATE POLICY "identity_documents_demo_select" ON storage.objects
 -- （悪用されても画像が汚染されるだけで、機微情報の漏洩ではないため許容）。
 --
 -- 根本対応（誰がアップロード本人か・誰が審査担当者かを認証で区別する）は
--- 別途 Auth + RLS 導入時に行う（docs/legal/05_open-issues.md 参照）。
+-- 別途 Auth + RLS 導入時に行う（migration 022 で対応済み）。
 
 DROP POLICY IF EXISTS "identity_documents_demo_select" ON storage.objects;
 

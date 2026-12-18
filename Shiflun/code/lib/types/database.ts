@@ -244,7 +244,7 @@ export type WorkerFlag = {
   created_at: string;
 };
 
-/** Phase 9-A で追加。docs/legal/02_money-flow.md 案A（無仲介・手動記録）の暫定実装 */
+/** Phase 9-A で追加。無仲介・手動記録方式の暫定実装 */
 export type PayoutStatus = "pending" | "paid";
 export type PayoutMethod = "manual" | "platform";
 

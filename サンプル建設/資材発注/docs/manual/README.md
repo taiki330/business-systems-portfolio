@@ -13,12 +13,10 @@ docs/manual/
 ├─ admin/
 │  ├─ admin.md                          … 編集用Markdown原稿
 │  ├─ 資材管理システム_事務操作マニュアル.pdf   … 配布用PDF
-│  ├─ review_notes_admin.md             … コードと画面の食い違い等の記録
 │  └─ screenshot_index_admin.md         … スクリーンショット⇔機能の対応表
 ├─ center/   （同様の構成）
 ├─ vendor/   （同様の構成）
 ├─ screenshots/{admin,center,vendor}/   … 撮影したスクリーンショット一式
-├─ manual_review_notes.md               … 3ロール分の気づき・要確認事項の統合版
 └─ tools/build-pdf.mjs                  … Markdown原稿 → PDF 変換ツール
 ```
 

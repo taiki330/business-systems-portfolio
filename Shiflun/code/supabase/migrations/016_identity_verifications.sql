@@ -6,8 +6,7 @@
 -- provider カラムは 'manual'（今回実装）から将来 'trustdock' 等の外部ベンダーへ
 -- 差し替えることを想定した拡張ポイント。
 --
--- 個人情報の取扱いはdocs/legal/04_questions-lawyer.md「5. 個人情報」の
--- 弁護士確認待ち事項であるため、本番投入前に要確認。
+-- 個人情報の取扱いは本番投入前に要確認。
 
 CREATE TABLE public.identity_verifications (
   id UUID PRIMARY KEY DEFAULT gen_random_uuid(),
@@ -43,7 +42,6 @@ ON CONFLICT (id) DO NOTHING;
 -- 機微情報の入れ物として本番運用に耐えない設定であり、
 -- 「URL（バケット名・ファイルパス）を知っていれば誰でも読み書きできる」状態になる。
 -- 本番導入前に、認証済みユーザー・本人・審査担当者のみに制限すること
--- （docs/legal/04_questions-lawyer.md「5. 個人情報」の弁護士確認と合わせて要対応）。
 -- ============================================================
 CREATE POLICY "identity_documents_demo_insert" ON storage.objects
   FOR INSERT TO anon

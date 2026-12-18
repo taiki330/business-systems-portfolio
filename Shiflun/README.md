@@ -8,7 +8,7 @@
 
 ## 見てほしい場所
 
-- サービスの仕組み: `code/docs/legal/01_service-overview.md`
+- サービスの仕組み・実装フェーズ: `code/README.md`
 - データベースの設計と変更の流れ: `code/supabase/migrations/`(001〜026)
 - ログインとアクセス制限(RLS): `code/supabase/migrations/022_auth_rls.sql`
 - 18歳未満の夜間規制: `code/supabase/migrations/026_privacy_store_change_minor_suspension.sql`

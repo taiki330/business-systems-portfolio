@@ -1,6 +1,6 @@
 -- Shiflun Phase 9-A: 支払い状況の手動記録（お金の流れの「案A：無仲介」を暫定実装）
 --
--- 背景: docs/legal/02_money-flow.md の案A（Shiflunは資金に触れず、店舗が直接ワーカーへ
+-- 背景: 無仲介方式（Shiflunは資金に触れず、店舗が直接ワーカーへ
 -- 支払う）に沿って、Shiflunは実際の送金は行わず「いくら払うべきか」の記録と
 -- 「店舗が支払い済みと申告する」機能だけを提供する。決済代行（PAY.JP Platform等）を
 -- 挟む案Bへ切り替える場合は、provider/provider_reference_id を使って拡張する想定。

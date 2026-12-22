@@ -2,6 +2,8 @@
 
 店舗とワーカーをつなぐ、シフト連動型のスポットワークマッチングアプリです。Next.js + TypeScript + Supabase(Capacitor で iOS/Android 化)。
 
+2人でのチーム開発です。お客様の声をもとに必要な機能を2人で話し合って決め、機能を追加してきました。私は設計と実装を担当しています。
+
 - ポートフォリオページ: [`portfolio/shiflun-portfolio.html`](portfolio/shiflun-portfolio.html)(公開版: https://claude.ai/artifact/EBciGWSwVJEaAuKEHzTUjx)
 - ソースコード: [`code/`](code/README.md)
 

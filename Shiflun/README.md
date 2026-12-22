@@ -4,7 +4,6 @@
 
 - ポートフォリオページ: [`portfolio/shiflun-portfolio.html`](portfolio/shiflun-portfolio.html)(公開版: https://claude.ai/artifact/EBciGWSwVJEaAuKEHzTUjx)
 - ソースコード: [`code/`](code/README.md)
-- コミット履歴: [`commit-history.txt`](commit-history.txt)
 
 ## 見てほしい場所
 
